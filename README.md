@@ -1,95 +1,94 @@
-# Hi, I'm MD. Sakib Hasan 👋
+# Hi there, I'm Md. Sakib Hasan 👋
 
-🚀 **Cloud Engineer & Aspiring Red Team Operator**
+### 🛡️ Incoming SOC Engineer @ Grameenphone | Cloud & Security Enthusiast
+**Cloud Engineer & Aspiring Red Team Operator**
 
-I’m a Cloud Engineer with hands-on experience in AWS services, cloud architecture, and network management — now building a strong foundation in offensive security, ethical hacking, and red teaming. I thrive on designing secure, scalable infrastructures **and** breaking them to find weaknesses before attackers do.
-
----
-
-## 🔭 **Current Roles**
-
-**Information Technology Executive — Ecomclips**  
-*Nov 2024 – Present · Mirpur, Dhaka, Bangladesh (On-site)*  
-- Troubleshoot hardware/software issues in hybrid and on-site environments  
-- Provide Level 1/2 IT support, device setup, secure data management  
-- Coordinate with teams to ensure system uptime and reliability  
-- Maintain documentation of systems, updates, and user activity
-
-**Cyber Security Intern — The Red Users**  
-*May 2025 – Jun 2025 · Remote*  
-- Perform network and web app security testing using Wireshark, OWASP ZAP, and WebGoat  
-- Build home labs with Kali Linux for exploit testing and vulnerability research  
-- Analyze threats, inspect packets, and configure firewalls  
-- Document findings, attack scenarios, and remediation steps
-
-**Junior Executive — SkyTech Solutions**  
-*Nov 2023 – Nov 2024 · Dhaka, Bangladesh (On-site)*  
-- Led IT support and cloud projects for campaigns like **10 Minute School** and **Stemz**  
-- Provided first-level troubleshooting for internal IT infrastructure  
-- Assisted in system documentation, data analysis, and client communications
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/md-sakib-hasan-infosec)
+[![Portfolio](https://img.shields.io/badge/Web-Portfolio-orange?style=flat&logo=netlify)](https://sakibinfosec.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:hsakib002@gmail.com)
 
 ---
 
-## 🌱 **Learning & Certifications**
+### 🚀 Professional Summary
+I am a **Cloud Engineer** and **Security Practitioner** transitioning into critical infrastructure defense. With a background in managing AWS architectures and solving hardware/network challenges, I am now building a strong foundation in **Offensive Security**, **Ethical Hacking**, and **Red Teaming**.
 
-- **AWS Certified Cloud Practitioner** (Oct 2024)
-- **AWS Technical Essentials**
-- **HCIA-Cloud Computing (Huawei)**
-- **Digital Marketing Certification (Creative IT)**
-- **Ethical Hacking: Introduction to Ethical Hacking (Cybrary)**
-- Preparing for: **AWS Certified Solutions Architect – Associate**, **RHCSA**, **eJPT**, **CEH**
+My mission is to design secure infrastructures and *break them* to find weaknesses before attackers do.
 
----
-
-## 💻 **Technical Skills**
-
-**Cloud & Security:**  
-- AWS (EC2, S3, Lambda, VPC, IAM)  
-- HCIA Cloud Computing  
-- VPC, VPN, IAM, Firewalls
-
-**Operating Systems:**  
-- Linux (Ubuntu, Kali)  
-- Windows Server
-
-**Offensive Security & Tools:**  
-- Kali Linux, Burp Suite, Nmap, Wireshark  
-- OWASP ZAP, WebGoat, DVWA  
-- SQLMap, Nikto
-
-**Automation & Scripting:**  
-- Bash, Python
-
-**Other:**  
-- Incident Response, Threat Analysis, System Logging & Monitoring  
-- Strong communication, documentation, and problem-solving
+* 🔭 **Incoming Role:** SOC Engineer at **Grameenphone (GP House)** (Feb 2026)
+* 🛠️ **Current Focus:** Simulating realistic adversary techniques & Defensive Bypasses.
+* 🌱 **Learning:** AWS Solutions Architect, RHCSA, eJPT, CEH.
 
 ---
 
-## 📊 **Key Projects**
+### 🛠️ Technical Arsenal
 
-- **Edge Computing in the Cloud (Thesis):**  
-  Improving latency-sensitive applications using AWS Edge Computing.
-
-- **Home Offensive Security Lab:**  
-  Daily practice with vulnerability scanning, manual exploitation, and defensive bypasses. Testing common web vulnerabilities like **SQL Injection**, **XSS**, and **CSRF** — reporting impact and suggesting remediation.
-
----
-
-## 🎯 **Goal**
-
-My mission is clear:  
-🔍 Find security gaps **before real attackers do**.  
-💥 Simulate realistic adversary techniques.  
-📈 Grow into a **Red Team Operator** delivering impactful insights to strengthen organizations’ defenses.
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **☁️ Cloud & Infrastructure** | AWS (EC2, S3, Lambda, VPC, IAM), Huawei Cloud, Windows Server, Linux (Ubuntu/Kali) |
+| **🛡️ Offensive Security** | Burp Suite, Nmap, Wireshark, OWASP ZAP, SQLMap, Metasploit, DVWA, WebGoat |
+| **🔍 SOC & Defense** | Incident Response, Threat Analysis, System Logging, Firewall Configuration |
+| **💻 Scripting** | Python, Bash, Automation |
 
 ---
 
-## 📫 **Let’s Connect**
+### 💼 Professional Experience
 
-- **LinkedIn:** [md-sakib-hasan](https://www.linkedin.com/in/md-sakib-hasan-infosec)
-- **Email:** hsakib002@gmail.com
+#### **Incoming SOC Engineer**
+**Grameenphone Ltd. (Telenor)** | *Dhaka (GP House)*
+*Feb 2026 - Present*
+* *Upcoming:* Monitoring and securing large-scale telecom infrastructure, SIEM analysis, and incident response.
+
+#### **Assistant Network Engineer (RF)**
+**Amber IT Ltd.** | *Gulshan-1, Dhaka*
+*Oct 2025 - Present*
+* Securing WISP infrastructure, configuring L2/L3 devices (VLANs, Trunks), and managing RF spectrum stability.
+
+#### **Cyber Security Intern**
+**The Red Users** | *Remote*
+*May 2025 – Jun 2025*
+* Performed network and web app security testing using **Wireshark**, **OWASP ZAP**, and **WebGoat**.
+* Built home labs with **Kali Linux** for exploit testing and vulnerability research.
+* Analyzed threats, inspected packets, and configured firewalls.
+* Documented findings, attack scenarios, and remediation steps.
+
+#### **Information Technology Executive**
+**Ecomclips** | *Mirpur, Dhaka*
+*Nov 2024 – Present*
+* Troubleshoot hardware/software issues in hybrid and on-site environments.
+* Provide Level 1/2 IT support, device setup, and secure data management.
+* Coordinate with teams to ensure system uptime and reliability.
+
+#### **Junior Executive**
+**SkyTech Solutions** | *Dhaka*
+*Nov 2023 – Nov 2024*
+* Led IT support and cloud projects for major campaigns like **10 Minute School** and **Stemz**.
+* Provided first-level troubleshooting for internal IT infrastructure.
+* Assisted in system documentation, data analysis, and client communications.
 
 ---
 
-**Download my [Resume](#)**
+### 📂 Key Projects & Labs
+
+#### 📡 **Edge Computing in the Cloud (Thesis)**
+* **Focus:** Improving latency-sensitive applications using AWS Edge Computing.
+* **Outcome:** Analyzed network latency reduction strategies for real-time cloud applications.
+
+#### 🏠 **Home Offensive Security Lab**
+* **Activity:** Daily practice with vulnerability scanning, manual exploitation, and defensive bypasses.
+* **Tech:** Testing common web vulnerabilities like **SQL Injection**, **XSS**, and **CSRF**—reporting impact and suggesting remediation.
+
+---
+
+### 📜 Certifications
+* **MikroTik Certified Network Associate (MTCNA)** - 2025
+* **Red Hat Certified System Administrator (RHCSA)** - 2025
+* **AWS Certified Cloud Practitioner** - Oct 2024
+* **Cisco Introduction to Cybersecurity**
+* **HCIA Cloud Computing (Huawei)**
+* **Ethical Hacking: Introduction (Cybrary)**
+
+---
+
+<div align="center">
+  <i>"Find security gaps before real attackers do."</i>
+</div>
