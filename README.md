@@ -1,94 +1,66 @@
-# Hi there, I'm Md. Sakib Hasan 👋
+# Hi there, I'm MD Sakib Hasan 👋
 
-### 🛡️ Incoming SOC Engineer @ Grameenphone | Cloud & Security Enthusiast
-**Cloud Engineer & Aspiring Red Team Operator**
+### Network Monitoring Engineer @ Huawei Technologies Bangladesh | Core Networks & SOC
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/md-sakib-hasan-infosec)
+**Telecom core-network monitoring · Network security · MSc IT System Security**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/sakib-hasan-infosec)
 [![Portfolio](https://img.shields.io/badge/Web-Portfolio-orange?style=flat&logo=netlify)](https://sakibinfosec.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:hsakib002@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:sakib.hasan.x0x@gmail.com)
 
 ---
 
-### 🚀 Professional Summary
-I am a **Cloud Engineer** and **Security Practitioner** transitioning into critical infrastructure defense. With a background in managing AWS architectures and solving hardware/network challenges, I am now building a strong foundation in **Offensive Security**, **Ethical Hacking**, and **Red Teaming**.
+### About
 
-My mission is to design secure infrastructures and *break them* to find weaknesses before attackers do.
+I work in 24/7 telecommunications infrastructure monitoring at **Huawei Technologies Bangladesh** — Front Office Core Operations on the **Grameenphone UDM project** (Feb 2026–present): 4G/5G Core and IMS monitoring, UDM / AAA / ENUM, Huawei iMaster MAE, alarm and KPI analysis, incident detection and escalation.
 
-* 🔭 **Incoming Role:** SOC Engineer at **Grameenphone (GP House)** (Feb 2026)
-* 🛠️ **Current Focus:** Simulating realistic adversary techniques & Defensive Bypasses.
-* 🌱 **Learning:** AWS Solutions Architect, RHCSA, eJPT, CEH.
+I am pursuing an **MSc in IT System Security at Bangladesh University of Professionals (BUP)** and working toward a **Core Network Engineer** role, with network security / SOC as a parallel track. My research interest is **RF signal classification and modulation recognition using CNN–LSTM hybrid deep learning models**.
 
 ---
 
-### 🛠️ Technical Arsenal
+### Experience
 
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **☁️ Cloud & Infrastructure** | AWS (EC2, S3, Lambda, VPC, IAM), Huawei Cloud, Windows Server, Linux (Ubuntu/Kali) |
-| **🛡️ Offensive Security** | Burp Suite, Nmap, Wireshark, OWASP ZAP, SQLMap, Metasploit, DVWA, WebGoat |
-| **🔍 SOC & Defense** | Incident Response, Threat Analysis, System Logging, Firewall Configuration |
-| **💻 Scripting** | Python, Bash, Automation |
+| Role | Organisation | Period |
+| --- | --- | --- |
+| Network Monitoring Engineer | Huawei Technologies Bangladesh (Grameenphone UDM project) | Feb 2026 – present |
+| Assistant Network Engineer (RF) | Amber IT Ltd. | Oct 2025 – Feb 2026 |
+| IT Executive | Isharifi | Nov 2024 – Oct 2025 |
 
----
+### Education
 
-### 💼 Professional Experience
+- **MSc, IT System Security** — Bangladesh University of Professionals (BUP), Jan 2025 – present
+- **BSc, Computer Science and Engineering** — City University, 2024
 
-#### **Incoming SOC Engineer**
-**Grameenphone Ltd. (Telenor)** | *Dhaka (GP House)*
-*Feb 2026 - Present*
-* *Upcoming:* Monitoring and securing large-scale telecom infrastructure, SIEM analysis, and incident response.
+### Certifications
 
-#### **Assistant Network Engineer (RF)**
-**Amber IT Ltd.** | *Gulshan-1, Dhaka*
-*Oct 2025 - Present*
-* Securing WISP infrastructure, configuring L2/L3 devices (VLANs, Trunks), and managing RF spectrum stability.
-
-#### **Cyber Security Intern**
-**The Red Users** | *Remote*
-*May 2025 – Jun 2025*
-* Performed network and web app security testing using **Wireshark**, **OWASP ZAP**, and **WebGoat**.
-* Built home labs with **Kali Linux** for exploit testing and vulnerability research.
-* Analyzed threats, inspected packets, and configured firewalls.
-* Documented findings, attack scenarios, and remediation steps.
-
-#### **Information Technology Executive**
-**Ecomclips** | *Mirpur, Dhaka*
-*Nov 2024 – Present*
-* Troubleshoot hardware/software issues in hybrid and on-site environments.
-* Provide Level 1/2 IT support, device setup, and secure data management.
-* Coordinate with teams to ensure system uptime and reliability.
-
-#### **Junior Executive**
-**SkyTech Solutions** | *Dhaka*
-*Nov 2023 – Nov 2024*
-* Led IT support and cloud projects for major campaigns like **10 Minute School** and **Stemz**.
-* Provided first-level troubleshooting for internal IT infrastructure.
-* Assisted in system documentation, data analysis, and client communications.
+- **Fortinet NSE 1** — Certified in Cybersecurity (Nov 2026)
+- **Fortinet NSE 2** — Introduction to Next Generation Firewall (Nov 2026)
+- **Red Hat Certified System Administrator (RHCSA)**
+- **AWS Certified Cloud Practitioner**
+- **HCIA Cloud Computing (Huawei)**
+- Huawei ICT Competition — **7th Place, Cloud Track (Bangladesh)**
 
 ---
 
-### 📂 Key Projects & Labs
+### Current focus
 
-#### 📡 **Edge Computing in the Cloud (Thesis)**
-* **Focus:** Improving latency-sensitive applications using AWS Edge Computing.
-* **Outcome:** Analyzed network latency reduction strategies for real-time cloud applications.
+- **NSE 3** — FortiGate 7.6 Operator (in progress)
+- **Core network foundation** — 2G–5G, EPC, IMS, subscriber data, policy & charging
+- Next: **SC-900 → SC-200 → FortiSIEM Analyst**, then NSE 4; CCNA revision in parallel
+- **Research** — RF signal classification with CNN–LSTM; IEEE paper under review at **ICFEC 2027** (Submission 14)
 
-#### 🏠 **Home Offensive Security Lab**
-* **Activity:** Daily practice with vulnerability scanning, manual exploitation, and defensive bypasses.
-* **Tech:** Testing common web vulnerabilities like **SQL Injection**, **XSS**, and **CSRF**—reporting impact and suggesting remediation.
+### Selected projects
 
----
-
-### 📜 Certifications
-* **MikroTik Certified Network Associate (MTCNA)** - 2025
-* **Red Hat Certified System Administrator (RHCSA)** - 2025
-* **AWS Certified Cloud Practitioner** - Oct 2024
-* **Cisco Introduction to Cybersecurity**
-* **HCIA Cloud Computing (Huawei)**
-* **Ethical Hacking: Introduction (Cybrary)**
+- **Edge Computing in the Cloud (BSc thesis)** — AWS Wavelength for latency-sensitive applications in Bangladesh; corrected report and IEEE paper in [Edge-Computing-in-the-Cloud-Thesis](https://github.com/shsakib0002/Edge-Computing-in-the-Cloud-Thesis)
+- **Smart NOC** — network operations centre dashboard (Python/Flask) for ISP infrastructure monitoring
+- **RF-Automation** — ISP radio-link monitoring (Node.js/Express backend + dashboard)
+- **Radio-Frequency** — FastAPI NOC inventory and radio monitoring tool
 
 ---
 
-<div align="center">
-  <i>"Find security gaps before real attackers do."</i>
-</div>
+### Links
+
+- 🌐 Portfolio: https://sakibinfosec.netlify.app/
+- 💼 LinkedIn: https://www.linkedin.com/in/sakib-hasan-infosec
+- 📄 Thesis & publication: https://github.com/shsakib0002/Edge-Computing-in-the-Cloud-Thesis
+- ✉️ sakib.hasan.x0x@gmail.com
